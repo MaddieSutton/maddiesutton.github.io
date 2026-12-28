@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#183c35">
+    <meta name="description" content="A thematic map of papers about survival, migration, demographic methods, and population change.">
+    <title>Survival’s Greatest Hits Mixtape | Madison Sutton</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mixtape.css">
+    <script src="mixtape.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Madison Sutton home">MS<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#research">Research</a>
+        <a href="index.html#publications">Papers</a>
+        <a href="index.html#cv">CV</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="nav-feature" href="survival-mixtape.html" aria-current="page">Survival’s Greatest Hits <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main" class="mixtape-main">
+      <section class="mixtape-hero">
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Demography / reading map</p>
+        <h1>Survival’s Greatest<br><em>Hits Mixtape</em></h1>
+        <div class="mixtape-deck">
+          <p>A shared reading list about how survival, migration, demographic methods, and population change fit together—from birds across the annual cycle to comparative studies in other taxa.</p>
+          <p class="placeholder-note">This map organizes 24 suggestions from the shared reading sheet by topic. The groupings show thematic overlap, not direct citation or causal relationships.</p>
+        </div>
+        <a class="text-link sheet-link" href="https://docs.google.com/spreadsheets/d/13hCPihsiJd50tkDtTNpxgfgEH-U7FUJ8-3qiiRn5HcM/edit?gid=1878829375#gid=1878829375" target="_blank" rel="noopener noreferrer">Open the shared reading sheet <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="map-section" aria-labelledby="map-title">
+        <div class="map-heading">
+          <div>
+            <p class="eyebrow">The listening map</p>
+            <h2 id="map-title">A map of survival research</h2>
+          </div>
+          <p>Select any numbered paper node to read its citation and the notes from the sheet. Lines connect papers to shared themes; they do not represent citations.</p>
+        </div>
+        <div class="map-layout">
+          <div class="graph-frame">
+            <svg id="paper-network" viewBox="0 0 1080 760" role="group" aria-labelledby="network-title network-description">
+              <title id="network-title">Thematic network of 24 papers about survival and demography</title>
+              <desc id="network-description">Four topic clusters connect each paper to a shared theme. Select a numbered paper node to read its citation and notes.</desc>
+            </svg>
+            <div class="map-legend" aria-label="Map themes">
+              <span><i class="legend-dot annual" aria-hidden="true"></i> Full annual cycle</span>
+              <span><i class="legend-dot methods" aria-hidden="true"></i> Methods &amp; monitoring</span>
+              <span><i class="legend-dot drivers" aria-hidden="true"></i> Population drivers</span>
+              <span><i class="legend-dot mortality" aria-hidden="true"></i> Mortality &amp; case studies</span>
+            </div>
+            <p class="graph-caption">Numbers identify papers in the detail panel and paper library below.</p>
+          </div>
+          <aside class="paper-detail" aria-live="polite" aria-atomic="true">
+            <p class="eyebrow" id="detail-category">Select a paper</p>
+            <h3 id="detail-title">Explore the reading map</h3>
+            <dl>
+              <div><dt>Citation</dt><dd id="detail-citation">Choose a numbered node or an entry in the paper library.</dd></div>
+              <div><dt>What it covers</dt><dd id="detail-summary">The sheet’s notes explain the paper’s question, data, or approach.</dd></div>
+              <div><dt>Why it stands out</dt><dd id="detail-note">A short perspective from the shared reading sheet.</dd></div>
+            </dl>
+            <a id="detail-link" class="button button-dark" aria-disabled="true">No DOI link in source sheet</a>
+          </aside>
+        </div>
+        <details class="paper-library">
+          <summary>Browse all 24 papers and notes</summary>
+          <div id="paper-library"></div>
+        </details>
+        <noscript><p class="noscript-note">Enable JavaScript to explore the paper map. The complete source list is available in the <a href="https://docs.google.com/spreadsheets/d/13hCPihsiJd50tkDtTNpxgfgEH-U7FUJ8-3qiiRn5HcM/edit?gid=1878829375#gid=1878829375">shared reading sheet</a>.</p></noscript>
+      </section>
+      <section class="mixtape-note">
+        <p class="eyebrow">About this map</p>
+        <p>The papers and annotations come from the shared sheet. Group placement is an editorial guide to overlapping topics, not a claim that two papers cite one another or demonstrate the same result.</p>
+        <a class="text-link" href="index.html">← Back to Madison’s website</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark" href="index.html" aria-label="Madison Sutton home">MS<span>.</span></a>
+      <p>Dr. Madison O. Sutton · Smithsonian Migratory Bird Center</p>
+      <a href="#main">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
